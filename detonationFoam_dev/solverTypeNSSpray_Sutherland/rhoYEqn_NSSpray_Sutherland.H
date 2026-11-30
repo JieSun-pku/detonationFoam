@@ -4,7 +4,7 @@ tmp<fv::convectionScheme<scalar>> mvConvection
     (
         mesh,
         fields,
-        phi,
+        rhoPhi,
         mesh.divScheme("div(rhoPhi,Yi_h)")
     )
 );
